@@ -20,6 +20,7 @@ const NearbyJobs = () => {
     appliedJobs,
     setAppliedJobs,
   ] = useState([]);
+  const [search, setSearch] = useState("");
 
   const fetchJobs =
     async () => {
@@ -139,10 +140,29 @@ const NearbyJobs = () => {
       <h1 className="text-3xl font-bold mb-6">
         Nearby Jobs
       </h1>
+      <div className="mb-8">
+  <input
+    type="text"
+    placeholder="🔍 Search by Job, Skill or Location..."
+    value={search}
+    onChange={(e) => setSearch(e.target.value)}
+    className="w-full md:w-[450px] px-5 py-3 border border-gray-300 rounded-xl shadow-sm focus:ring-2 focus:ring-teal-600 focus:outline-none"
+  />
+</div>
 
       <div className="grid md:grid-cols-3 gap-6">
 
-        {jobs.map((job) => {
+        {jobs
+  .filter((job) => {
+    const value = search.toLowerCase();
+
+    return (
+      job.title?.toLowerCase().includes(value) ||
+      job.location?.toLowerCase().includes(value) ||
+      job.description?.toLowerCase().includes(value)
+    );
+  }).map((job) => {
+          
 
           const isApplied =
             appliedJobs.includes(
