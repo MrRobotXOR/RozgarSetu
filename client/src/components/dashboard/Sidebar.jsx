@@ -31,7 +31,7 @@ const Sidebar = ({ role }) => {
 
       {/* Logo */}
       <h2 className="text-2xl font-bold mb-10 text-teal-400 tracking-wide">
-        RozgarSetu
+        InternLink
       </h2>
 
       {/* Links */}
@@ -78,7 +78,7 @@ const Sidebar = ({ role }) => {
       {/* Footer */}
       <div className="text-xs text-slate-500 text-center pt-4 border-t border-slate-800">
 
-        © RozgarSetu 2026
+        © InternLink 2026
 
       </div>
 

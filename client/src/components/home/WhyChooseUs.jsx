@@ -5,7 +5,7 @@ const WhyChooseUs = () => {
       <div className="max-w-7xl mx-auto px-6 text-center">
 
         <h2 className="text-4xl font-bold mb-6">
-          Why RozgarSetu?
+          Why InternLink?
         </h2>
 
         <p>

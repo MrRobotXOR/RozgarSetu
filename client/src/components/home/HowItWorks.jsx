@@ -43,7 +43,7 @@ const HowItWorks = () => {
           </h2>
 
           <p className="mt-5 text-gray-500 text-lg max-w-2xl mx-auto">
-            RozgarSetu makes finding jobs and hiring workers simple, fast,
+            InternLink makes finding jobs and hiring workers simple, fast,
             and secure.
           </p>
 

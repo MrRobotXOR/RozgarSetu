@@ -9,7 +9,7 @@ const Navbar = () => {
           to="/"
           className="text-2xl font-bold text-teal-700"
         >
-          RozgarSetu
+          InternLink
         </Link>
 
         <div className="flex gap-6 items-center">

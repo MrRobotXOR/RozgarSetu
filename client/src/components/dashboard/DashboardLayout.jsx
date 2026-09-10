@@ -28,7 +28,7 @@ const DashboardLayout = ({
         <div className="bg-white shadow p-4 flex justify-between items-center">
 
           <h1 className="text-xl font-bold">
-            RozgarSetu
+           InternLink
           </h1>
 
           <button

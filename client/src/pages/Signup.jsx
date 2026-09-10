@@ -32,7 +32,7 @@ const Signup = () => {
         {/* LEFT */}
         <div className="hidden md:flex flex-col justify-center items-center bg-teal-700 text-white p-10">
 
-          <h1 className="text-4xl font-bold">Join RozgarSetu 🚀</h1>
+          <h1 className="text-4xl font-bold">Join InternLink 🚀</h1>
 
           <p className="mt-4 text-center text-white/90">
             Find jobs or hire workers instantly with trusted platform.

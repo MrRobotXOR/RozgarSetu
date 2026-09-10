@@ -42,7 +42,7 @@ const WhyChoose = () => {
           </span>
 
           <h2 className="text-5xl font-extrabold mt-6 text-gray-900">
-            Why Choose RozgarSetu?
+            Why Choose InternLink?
           </h2>
 
           <p className="text-gray-500 mt-4 text-lg max-w-2xl mx-auto">

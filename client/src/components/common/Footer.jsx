@@ -4,7 +4,7 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto text-center">
 
         <h2 className="text-2xl font-bold">
-          RozgarSetu
+         InternLink
         </h2>
 
         <p className="mt-3 text-gray-300">
